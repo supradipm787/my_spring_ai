@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: ai_java_1
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
