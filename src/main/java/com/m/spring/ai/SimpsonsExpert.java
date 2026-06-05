@@ -26,7 +26,7 @@ public class SimpsonsExpert {
 				 """;
 		var fullPrompt = chatClient.prompt().system(systemMessage).user(prompt);
 		
-		//String resp = "Here is our prompt : " + prompt;
+		
 		String resp = fullPrompt.call().content();
 		return resp;
 		
